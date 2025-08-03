@@ -1,6 +1,4 @@
 cmake_minimum_required(VERSION 2.8.3)
-SET(CMAKE_CXX_STANDARD 11)
-SET(CMAKE_CXX_STANDARD_REQUIRED ON)
 project(teraranger)
 
 find_package(catkin REQUIRED COMPONENTS
